@@ -75,7 +75,7 @@ I am a final-year direct-entry PhD student at the Institute of Information Engin
 - <span class="pub-tag pub-tag--emnlp">EMNLP 2025</span> [CBP-Tuning: Efficient Local Customization for Black-box Large Language Models](https://arxiv.org/abs/2509.12112)
   <br>Jiaxuan Zhao<sup>*</sup>, **Naibin Gu**<sup>*</sup>, Yuchen Feng, Xiyu Liu, Peng Fu, Zheng Lin, Weiping Wang
 
-- <span class="pub-tag pub-tag--acl">Findings of ACL 2024</span> [Light-PEFT: Lightening Parameter-Efficient Fine-Tuning via Early Pruning](https://aclanthology.org/2024.findings-acl.447/)
+- <span class="pub-tag pub-tag--acl">ACL 2024 (Findings)</span> [Light-PEFT: Lightening Parameter-Efficient Fine-Tuning via Early Pruning](https://aclanthology.org/2024.findings-acl.447/)
   <br>**Naibin Gu**, Peng Fu, Xiyu Liu, Bowen Shen, Zheng Lin, Weiping Wang
 
 - <span class="pub-tag pub-tag--acl">ACL 2023</span> [A Gradient Control Method for Backdoor Attacks on Parameter-Efficient Tuning](https://aclanthology.org/2023.acl-long.194/)
@@ -87,7 +87,7 @@ I am a final-year direct-entry PhD student at the Institute of Information Engin
 
 ## 🧩 Efficient Model Architectures
 
-- <span class="pub-tag pub-tag--emnlp">Findings of EMNLP 2026</span> [CoRe-MoE: Compact Reusable MoE for Continual Multimodal Instruction Tuning](https://arxiv.org/abs/2608.27867)
+- <span class="pub-tag pub-tag--emnlp">EMNLP 2026 (Findings)</span> [CoRe-MoE: Compact Reusable MoE for Continual Multimodal Instruction Tuning](https://arxiv.org/abs/2608.27867)
   <br>Runze Liu<sup>*</sup>, **Naibin Gu**<sup>*</sup>, Mingxu Ai, Yuqing Li, Peng Fu, Zheng Lin, Weiping Wang
 
 - <span class="pub-tag pub-tag--preprint">Preprint</span> [Mixture of Universal Experts: Scaling Virtual Width via Depth-Width Transformation](https://arxiv.org/abs/2603.04971)
