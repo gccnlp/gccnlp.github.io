@@ -87,11 +87,11 @@ I am a final-year direct-entry PhD student at the Institute of Information Engin
 
 ## 🧩 Efficient Model Architectures
 
+- <span class="pub-tag pub-tag--neurips">ICLR 2027</span> [Mixture of Universal Experts: Scaling Virtual Width via Depth-Width Transformation](https://arxiv.org/abs/2603.04971)
+  <br>Yilong Chen<sup>*</sup>, **Naibin Gu**<sup>*</sup>, Junyuan Shang, Zhenyu Zhang, Yuchen Feng, Jiawei Sheng, Tingwen Liu, Shuohuan Wang, Yu Sun, Hua Wu, Haifeng Wang
+
 - <span class="pub-tag pub-tag--emnlp">EMNLP 2026 (Findings)</span> [CoRe-MoE: Compact Reusable MoE for Continual Multimodal Instruction Tuning](https://arxiv.org/abs/2608.27867)
   <br>Runze Liu<sup>*</sup>, **Naibin Gu**<sup>*</sup>, Mingxu Ai, Yuqing Li, Peng Fu, Zheng Lin, Weiping Wang
-
-- <span class="pub-tag pub-tag--preprint">Preprint</span> [Mixture of Universal Experts: Scaling Virtual Width via Depth-Width Transformation](https://arxiv.org/abs/2603.04971)
-  <br>Yilong Chen<sup>*</sup>, **Naibin Gu**<sup>*</sup>, Junyuan Shang, Zhenyu Zhang, Yuchen Feng, Jiawei Sheng, Tingwen Liu, Shuohuan Wang, Yu Sun, Hua Wu, Haifeng Wang
 
 - <span class="pub-tag pub-tag--preprint">Preprint</span> [Elastic MoE: Unlocking the Inference-Time Scalability of Mixture-of-Experts](https://arxiv.org/abs/2509.21892)
   <br>**Naibin Gu**, Zhenyu Zhang, Yuchen Feng, Yilong Chen, Peng Fu, Zheng Lin, Shuohuan Wang, Yu Sun, Hua Wu, Weiping Wang, Haifeng Wang
@@ -105,14 +105,6 @@ I am a final-year direct-entry PhD student at the Institute of Information Engin
 - <span class="pub-tag pub-tag--acl">ACL 2025</span> [DIVE into MoE: Diversity-Enhanced Reconstruction of Large Language Models from Dense into Mixture-of-Experts](https://arxiv.org/abs/2506.09351)
   <br>Yuchen Feng<sup>*</sup>, Bowen Shen<sup>*</sup>, **Naibin Gu**, Jiaxuan Zhao, Peng Fu, Zheng Lin, Weiping Wang
 
-
-## 🤝 Other Collaborative Papers
-
-- <span class="pub-tag pub-tag--ijcai">IJCAI 2026</span> [Causal Path Alignment: Anchoring the Optimization Trajectory for Controllable In-Parameter Knowledge Editing](https://www.ijcai.org/proceedings/2026/655)
-  <br>Xiyu Liu, Zhengxiao Liu, **Naibin Gu**, Zheng Lin, Weiping Wang
-
-- <span class="pub-tag pub-tag--aaai">AAAI 2025</span> [Relation Also Knows: Rethinking the Recall and Editing of Factual Associations in Auto-Regressive Transformer Language Models](https://arxiv.org/abs/2408.15091)
-  <br>Xiyu Liu, Zhengxiao Liu, **Naibin Gu**, Zheng Lin, Wanli Ma, Ji Xiang, Weiping Wang
 
 <small><sup>*</sup> Equal contribution.</small>
 
